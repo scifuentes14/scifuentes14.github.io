@@ -5,8 +5,8 @@ ShowBreadCrumbs: false
 ---
 
 <div class="cv-actions">
-  <a href="/NewCV_SC_2026-07-28.pdf" target="_blank" rel="noopener" class="cv-btn">View CV (PDF)</a>
-  <a href="/NewCV_SC_2026-07-28.pdf" download="Sebastian_Cifuentes_CV.pdf" class="cv-btn cv-btn-outline">Download CV</a>
+  <a href="/NewCV_SC_2026-12-02.pdf" target="_blank" rel="noopener" class="cv-btn">View CV (PDF)</a>
+  <a href="/NewCV_SC_2026-12-02.pdf" download="Sebastian_Cifuentes_CV.pdf" class="cv-btn cv-btn-outline">Download CV</a>
 </div>
 
 ## Education
@@ -18,9 +18,9 @@ ShowBreadCrumbs: false
 ## References
 
 - **Carlos F. Avenancio-León**, Assistant Professor of Finance, Rady School of Management, UC San Diego & NBER — cavenancioleon@ucsd.edu
-- **Richard R. Townsend**, Associate Professor of Finance, Rady School of Management, UC San Diego & NBER — rrtownsend@ucsd.edu
+- **Richard R. Townsend**, Professor of Finance, Rady School of Management, UC San Diego & NBER — rrtownsend@ucsd.edu
 - **Michael Reher**, Associate Professor of Finance, Rady School of Management, UC San Diego — mreher@ucsd.edu
-- **Gaurav Khanna**, Associate Professor of Economics, School of Global Policy and Strategy, UC San Diego — gakhanna@ucsd.edu
+- **Gaurav Khanna**, Associate Professor of Economics, School of Global Policy and Strategy, UC San Diego & NBER — gakhanna@ucsd.edu
 
 ## Research Experience
 

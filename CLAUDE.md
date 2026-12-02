@@ -28,6 +28,6 @@ Pushes to `main` trigger `.github/workflows/hugo.yml`, which builds with Hugo (i
 
 **Styling**: `assets/css/extended/academic-home.css` is a full custom skin layered on top of PaperMod's base CSS (`assets/css/common/*`, `assets/css/core/theme-vars.css`), giving the site a UC San Diego color scheme. Custom CSS variables (`--ucsd-navy`, `--ucsd-blue`, `--ucsd-gold`, etc.) are defined in `assets/css/core/theme-vars.css` for both light and dark `:root` blocks and wired into PaperMod's own variables (`--primary`, `--content`, `--darkcolor`) there — even though the dark-mode theme toggle is disabled (`disableThemeToggle: true`, `defaultTheme: light`).
 
-**Site config** (`config.yml`) drives nav (`menu.main`), the sidebar bio (`params.sidebar`), and social icons (`params.socialIcons`, including a link to the CV PDF in `static/`). Large binary assets (CV, job market paper, slides, headshots) live in `static/` and are referenced by absolute path (e.g. `/NewCV_SC_2026-07-28.pdf`) from content pages.
+**Site config** (`config.yml`) drives nav (`menu.main`), the sidebar bio (`params.sidebar`), and social icons (`params.socialIcons`, including a link to the CV PDF in `static/`). Large binary assets (CV, job market paper, slides, headshots) live in `static/` and are referenced by absolute path (e.g. `/NewCV_SC_2026-12-02.pdf`) from content pages.
 
 **Archive page** (`content/archive.md`) uses the theme's `archives` layout (`layouts/_default/archives.html`) to auto-list all content in reverse-chronological order.
